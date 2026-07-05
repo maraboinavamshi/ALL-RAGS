@@ -1,0 +1,41 @@
+# RAG System Dependencies
+# Compatible with Python 3.11.12
+# Install with: pip install -r requirements.txt
+
+# Core PDF Processing
+PyPDF2
+reportlab
+
+# LangChain Framework
+langchain
+langchain-community
+langchain-openai
+langchain-text-splitters
+
+# Vector Database
+faiss-cpu
+
+# BM25 Algorithm for Hybrid RAG
+rank_bm25
+
+# Local Embeddings (no API key required)
+sentence-transformers
+
+# PyTorch for sentence-transformers (CPU version)
+torch
+
+# Additional Dependencies for sentence-transformers
+regex
+tokenizers
+safetensors
+scikit-learn
+scipy
+
+# OpenAI (for alternative embeddings)
+openai
+
+# Text Processing
+tiktoken
+
+# Diagram Generation
+Pillow
